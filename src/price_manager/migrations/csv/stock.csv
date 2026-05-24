@@ -1,0 +1,11 @@
+id,producto_id,almacen,cantidad
+1,101,Deposito Avellaneda,10
+2,102,Local Central,25
+3,103,Local Central,40
+4,104,Deposito Norte,15
+5,105,Deposito Avellaneda,50
+6,106,Local Central,8
+7,107,Local Central,5
+8,108,Deposito Norte,20
+9,109,Deposito Avellaneda,30
+10,110,Local Central,12

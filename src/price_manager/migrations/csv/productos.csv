@@ -1,0 +1,11 @@
+id,nombre,descripcion,precio_valor,precio_fecha,moneda_id,categoria_id,proveedor_id
+101,Monitor 24 IPS,Full HD 75Hz,195000.0,2026-04-20,1,5,1
+102,Teclado Mecanico,Switch Blue RGB,48000.0,2026-04-20,1,6,2
+103,Mouse Gaming,12000 DPI,28000.0,2026-04-20,1,6,3
+104,SSD 1TB NVMe,Lectura 3500MB/s,98.0,2026-04-20,2,3,4
+105,RAM 16GB DDR4,3200MHz CL16,55.0,2026-04-20,2,4,5
+106,Core i5 12400F,6 Nucleos 4.4GHz,180.0,2026-04-20,2,1,6
+107,RTX 4060 Ti,8GB GDDR6,450.0,2026-04-20,2,2,7
+108,Fuente 650W,80 Plus Bronze,95000.0,2026-04-20,1,7,8
+109,Gabinete ATX,Vidrio Templado,75000.0,2026-04-20,1,8,9
+110,Motherboard B550,Socket AM4,155000.0,2026-04-20,1,1,10
